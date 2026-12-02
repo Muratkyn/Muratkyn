@@ -27,7 +27,7 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,graphql,postgres,aws,docker,jest,git&perline=13" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Node.js, GraphQL, PostgreSQL, AWS, Docker, Jest, Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,express,graphql,postgres,aws,docker,jest,git&perline=14" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Node.js, Express, GraphQL, PostgreSQL, AWS, Docker, Jest, Git" />
 </p>
 
 <br />
