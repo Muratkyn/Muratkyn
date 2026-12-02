@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋🏼, I'm Murat Koyun 👽</h1>
 <h3 align="center">🪐 Full-stack software engineer building B2B SaaS & AI features, based in the EU 🪐</h3>
-<img align="right" width="400" src="https://miro.medium.com/v2/resize:fit:1400/1*gReLR6hZjwyBxHmfLN1AVw.gif" alt="Developer at a desk" />
+<img align="right" width="384" src="https://miro.medium.com/v2/resize:fit:1400/1*gReLR6hZjwyBxHmfLN1AVw.gif" alt="Developer at a desk" />
 
 - 🔭 Software Engineer (Full-Stack) **@Voiseed**
 
@@ -10,13 +10,13 @@
 
 - 🌱 Working on **Tyana**, an AI contract & subscription assistant
 
-- 🌍 Based in the EU · open to new opportunities
+- 🌍 Based in the EU
 
 - 👨‍💻 Portfolio: [murat-dev.vercel.app](https://murat-dev.vercel.app/)
 
 - 📫 Hit me up: **mkoyun.dev@gmail.com**
 
-<br clear="right" />
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
