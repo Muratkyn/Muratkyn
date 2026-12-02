@@ -27,7 +27,35 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,express,graphql,postgres,aws,docker,jest,git&perline=14" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Node.js, Express, GraphQL, PostgreSQL, AWS, Docker, Jest, Git" />
+  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" title="Vue.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=redux" alt="Redux" title="Redux" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=graphql" alt="GraphQL" title="GraphQL" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=apollo" alt="Apollo GraphQL" title="Apollo GraphQL" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="48" height="48" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=bun" alt="Bun" title="Bun" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=dynamodb" alt="DynamoDB" title="DynamoDB" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" title="Vercel" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=bitbucket" alt="Bitbucket" title="Bitbucket" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=jest" alt="Jest" title="Jest" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" title="Vitest" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48" />
 </p>
 
 <br />
